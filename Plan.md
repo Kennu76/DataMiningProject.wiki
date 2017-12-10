@@ -11,6 +11,9 @@
 8. Complete Project presentation
 
 Kevin will do part 1 and 4.
+
 Tõnis will do part 2 and 3.
+
 Märten will do part 5 and 6.
+
 Everybody will help with part 7 and part 8 
